@@ -18,7 +18,7 @@ bool UserInputDouble(string input) {
         return false;
     }
 }
-
+// fgyfy
 // Функция ввода
 
   double EnterDouble(string label) {
